@@ -19,4 +19,4 @@ These are some projects I've been working on:
 
 Mostly Python, some C++. I've been using ROS 2, OpenCV, numpy, PyTorch and MediaPipe.
 
-Website: [anjalirosie.github.io](https://anjalirosie.github.io) · [LinkedIn](https://www.linkedin.com/in/anjalikomaranchath) · anjalikomaranchath@gmail.com
+[LinkedIn](https://www.linkedin.com/in/anjalikomaranchath) · anjalikomaranchath@gmail.com
