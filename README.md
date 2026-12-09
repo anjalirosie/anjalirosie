@@ -1,6 +1,6 @@
 ## Hi, I'm Anjali
 
-I'm a student interested in robotics software and computer vision, and I'm looking for a Summer 2027 internship.
+I'm a student interested in robotics software and computer vision.
 
 These are some projects I've been working on:
 
